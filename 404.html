@@ -2,6 +2,15 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Página no encontrada — Zapienz</title>
 <link rel="icon" href="/zapienz-scroll/assets/img/favicon.svg" type="image/svg+xml">
+<script>
+/* Cualquier variante de /app (mayusculas, diagonales de mas) entra a la app.
+   Sirve igual en zapienz.gamalabs.ai y en gamalabs26.github.io/zapienz-scroll. */
+(function(){var p=location.pathname,b=p.toLowerCase().indexOf('/zapienz-scroll/')===0?'/zapienz-scroll':'';
+var r=p.slice(b.length);
+if(/^\/+app(\/.*)?$/i.test(r)){location.replace(b+'/app/'+location.search+location.hash);return;}
+document.addEventListener('DOMContentLoaded',function(){var a=document.querySelector('a[href="/zapienz-scroll/"]');if(a)a.href=b+'/';});
+var l=document.querySelector('link[rel="icon"]');if(l)l.href=b+'/assets/img/favicon.svg';})();
+</script>
 <style>
  body{margin:0;min-height:100svh;display:grid;place-items:center;background:#0B1F47;color:#F4F7FF;
  font-family:"Sora",system-ui,sans-serif;font-weight:300;text-align:center;padding:28px}
