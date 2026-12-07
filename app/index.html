@@ -18,7 +18,28 @@
 
   <meta charset="UTF-8">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Zapienz: las ideas clave de los mejores libros, en audio y en 15 minutos.">
+  <link rel="preconnect" href="https://www.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://xxzjuzuouobfzbezuwxs.supabase.co" crossorigin>
+  <style>
+    html, body {
+      margin: 0;
+      background: #081225;
+    }
+    #zapienz-loading {
+      position: fixed;
+      inset: 0;
+      z-index: 1;
+      display: grid;
+      place-content: center;
+      justify-items: center;
+      gap: 16px;
+      color: #fff;
+      font: 600 1.5rem system-ui, sans-serif;
+    }
+  </style>
 
   <!-- iOS meta tags & icons -->
   <meta name="mobile-web-app-capable" content="yes">  <meta name="apple-mobile-web-app-capable" content="yes">
@@ -34,6 +55,28 @@
   <link rel="manifest" href="manifest.json">
 </head>
 <body>
+  <div id="zapienz-loading" role="status" aria-label="Cargando Zapienz">
+    <svg width="72" height="72" viewBox="-6.5 0 113 113" aria-hidden="true">
+      <g fill="#4AB472">
+        <rect x="6" y="23" width="12" height="19" rx="5.5"/>
+        <rect x="22" y="15" width="11" height="27" rx="5.5"/>
+        <rect x="37" y="6" width="11" height="36" rx="5.5"/>
+        <rect x="52" y="15" width="12" height="72" rx="6"/>
+        <rect x="68" y="23" width="11" height="45" rx="5.5"/>
+        <rect x="83" y="15" width="11" height="35" rx="5.5"/>
+        <rect x="6" y="92" width="12" height="21" rx="5.5"/>
+        <rect x="22" y="75" width="11" height="38" rx="5.5"/>
+        <rect x="37" y="51" width="11" height="62" rx="5.5"/>
+        <rect x="37" y="101" width="58" height="12" rx="6"/>
+      </g>
+    </svg>
+    <span aria-hidden="true">Zapienz</span>
+  </div>
+  <script>
+    window.addEventListener('flutter-first-frame', () => {
+      document.getElementById('zapienz-loading').remove();
+    }, { once: true });
+  </script>
   <!--
     You can customize the "flutter_bootstrap.js" script.
     This is useful to provide a custom configuration to the Flutter loader
