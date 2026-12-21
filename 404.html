@@ -4,10 +4,13 @@
 <link rel="icon" href="/zapienz-scroll/assets/img/favicon.svg" type="image/svg+xml">
 <script>
 /* Cualquier variante de /app (mayusculas, diagonales de mas) entra a la app.
+   /ios y /ios/ van a la ficha de App Store. En zapienz.gamalabs.ai el 307
+   de Vercel llega primero; esto cubre GitHub Pages y el 404 de Pages.
    Sirve igual en zapienz.gamalabs.ai y en gamalabs26.github.io/zapienz-scroll. */
 (function(){var p=location.pathname,b=p.toLowerCase().indexOf('/zapienz-scroll/')===0?'/zapienz-scroll':'';
 var r=p.slice(b.length);
 if(/^\/+app(\/.*)?$/i.test(r)){location.replace(b+'/app/'+location.search+location.hash);return;}
+if(/^\/+ios\/?$/i.test(r)){location.replace('https://apps.apple.com/app/zapienz/id6762142820');return;}
 document.addEventListener('DOMContentLoaded',function(){var a=document.querySelector('a[href="/zapienz-scroll/"]');if(a)a.href=b+'/';});
 var l=document.querySelector('link[rel="icon"]');if(l)l.href=b+'/assets/img/favicon.svg';})();
 </script>
