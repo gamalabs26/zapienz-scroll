@@ -8,6 +8,10 @@ const T={'.html':'text/html;charset=utf-8','.css':'text/css;charset=utf-8','.js'
 '.webmanifest':'application/manifest+json'};
 http.createServer((q,r)=>{
   let f=decodeURIComponent(q.url.split('?')[0]); if(f==='/')f='/index.html';
+  if(/^\/ios\/?$/i.test(f)){
+    r.writeHead(307,{Location:'https://apps.apple.com/app/zapienz/id6762142820'});
+    return r.end();
+  }
   const fp=p.join(RAIZ,f);
   fs.stat(fp,(e,st)=>{
     if(e||!st.isFile()){ r.writeHead(404,{'Content-Type':'text/html;charset=utf-8'});
